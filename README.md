@@ -4,8 +4,7 @@ Enterprise Architect based in Kuala Lumpur, specializing in **Core Banking Moder
 
 👤 **Author:** Naresh Sharma — Enterprise Architect (Kuala Lumpur)  
 🔗 **LinkedIn:** https://www.linkedin.com/in/nareshsharmas
-
-📚 **Explore the Wiki:** [Banking — Enterprise Architecture Wiki](https://github.com/Naresh2786)
+🔗 **Explore the Wiki:** [Banking — Enterprise Architecture Wiki](https://github.com/Naresh2786)
 
 ---
 
