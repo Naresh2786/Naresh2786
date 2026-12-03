@@ -12,9 +12,9 @@ Enterprise Architect based in Kuala Lumpur, specializing in **Core Banking Moder
 
 ## 📌 Featured Case Studies & Blueprints
 
-* 📉 **[Application Rationalization Playbook](https://github.com/Naresh2786/blob/main/governance/application-rationalization-framework.md)** — 38% Portfolio Reduction via TIME assessment matrix and legacy decommissioning.
-* 📱 **[Omnichannel Mobile Origination Blueprint](https://github.com/blob/main/blueprints/mobile-origination-architecture.md)** — +40% Processing Speed with zero-trust tablet onboarding and e-KYC/OCR automation.
-* 🔄 **[ADR-001: Decoupled Event-Driven Integration](https://github.com/blob/main/adrs/001-legacy-core-integration.md)** — Protecting monolithic core ledgers using CDC, CQRS, and Anti-Corruption Layers.
+* 📉 **[Application Rationalization Playbook](https://github.com/Naresh2786/banking-ea-wiki/blob/main/governance/application-rationalization-framework.md)** — 38% Portfolio Reduction via TIME assessment matrix and legacy decommissioning.
+* 📱 **[Omnichannel Mobile Origination Blueprint](https://github.com/Naresh2786/banking-ea-wiki/blob/main/blueprints/mobile-origination-architecture.md)** — +40% Processing Speed with zero-trust tablet onboarding and e-KYC/OCR automation.
+* 🔄 **[ADR-001: Decoupled Event-Driven Integration](https://github.com/Naresh2786/banking-ea-wiki/blob/main/adrs/001-legacy-core-integration.md)** — Protecting monolithic core ledgers using CDC, CQRS, and Anti-Corruption Layers.
 
 ---
 
