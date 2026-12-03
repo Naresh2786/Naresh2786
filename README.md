@@ -2,7 +2,9 @@
 
 Enterprise Architect based in Kuala Lumpur, specializing in **Core Banking Modernization, Application Portfolio Rationalization, Omnichannel Origination, and Technology Governance**.
 
-🔗 **Connect with me:** [LinkedIn](https://linkedin.com) | 📚 **Explore the Wiki:** [Banking — Enterprise Architecture Wiki](https://github.com)
+👤 **Author:** Naresh Sharma — Enterprise Architect (Kuala Lumpur)  
+🔗 **LinkedIn:** https://www.linkedin.com/in/nareshsharmas 
+📚 **Explore the Wiki:** [Banking — Enterprise Architecture Wiki](https://github.com/Naresh2786)
 
 ---
 
